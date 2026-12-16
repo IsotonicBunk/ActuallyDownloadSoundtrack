@@ -4,7 +4,7 @@ Download Newgrounds song by direct link!
 # About
 This mod adds a button in the song info menu that let you download the song by *direct link*
 
-![awesome picture of "download soundtrack" button](isotonicbunk.actually-download-soundtrack/probably-even-more-awesome-picture-ig-idk.png)
+![awesome picture of "download soundtrack" button](isotonicbunk.actually-download-soundtrack/probably-even-more-awesome-picture-ig-idk.png?width=250)
 
 # Examples
 This works with newgrounds songs. [(Example)](https://audio.ngfiles.com/723000/723714_Epilogue.mp3)
