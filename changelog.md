@@ -1,3 +1,5 @@
+# 1.0.3
+- MacOS support
 # 1.0.2
 - Updated to GD 2.2091 (rip download soundtrack button :pensive:)
 - Renamed mod to "Download Soundtrack"
