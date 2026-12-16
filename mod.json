@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
@@ -8,7 +8,7 @@
 	},
 	"id": "isotonicbunk.actually-download-soundtrack",
 	"name": "Download Soundtrack",
-	"version": "v1.0.2",
+	"version": "v1.0.3",
 	"developer": "isotonicbunk",
 	"description": "Download Newgrounds song by direct link!",
 	"links": {
